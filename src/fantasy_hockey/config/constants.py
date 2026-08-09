@@ -246,6 +246,15 @@ MULTI_WEEK_STREAM_OFFSET: Final[float] = -0.02
 # recent_form weight redistributes to fa_wev/drop_value (H.6)
 TREND_CONFIDENCE_GATE: Final[float] = 0.3
 
+# League Intelligence (spec: .scratch/league-intelligence/spec.md)
+PROJECTION_MODEL_VERSION: Final[str] = "phase-h-1"  # bump on scoring-model changes
+INTEL_MIN_LEAGUE_OBSERVATIONS: Final[int] = 20   # team-weeks before a league pattern surfaces
+INTEL_MIN_SELF_WEEKS: Final[int] = 5             # weeks before self-calibration activates
+INTEL_EFFECT_THRESHOLD_SIGMA: Final[float] = 1.5  # binomial-noise deviation to surface
+INTEL_CALIBRATION_CAP: Final[float] = 0.15       # ± cap on self-calibration offsets
+INTEL_STALENESS_NAG_DAYS: Final[int] = 8
+INTEL_PROFILE_SEASON_WINDOW: Final[int] = 2
+
 # z-based Category Impact thresholds (H.8): impacts are z × marginal value —
 # one scale for both modes (playoff amplification comes from marginals).
 SWING_Z_THRESHOLD: Final[float] = 0.5        # z needed to count a swing category

@@ -204,6 +204,23 @@ def predict_matchup(
                 opponent_weekly_roster=opponent_weekly_team
             )
 
+        # Bank this week's projections as observations for self-calibration
+        # (League Intelligence I.2). Best-effort: a snapshot failure must
+        # never break a prediction.
+        try:
+            from fantasy_hockey.db.connection import get_db_session
+            from fantasy_hockey.services.projection_snapshot_service import (
+                persist_projection_snapshots,
+            )
+
+            with get_db_session() as db_session:
+                persist_projection_snapshots(
+                    prediction, week=current_week, session=db_session
+                )
+                db_session.commit()
+        except Exception as snapshot_error:
+            logger.debug(f"Projection snapshot skipped: {snapshot_error}")
+
         # Display prediction
         display_prediction_table(console, prediction)
 
