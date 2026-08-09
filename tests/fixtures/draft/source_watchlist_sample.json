@@ -1,0 +1,20 @@
+[
+  {
+    "source_name": "Crome Aggregate Projections",
+    "source_type": "aggregate_projection",
+    "source_weight": 1.15,
+    "season": "2026",
+    "version": "v1",
+    "is_aggregate": true,
+    "notes": "User-trusted aggregate spreadsheet."
+  },
+  {
+    "source_name": "DtZ Fantasy Projections",
+    "source_type": "projection",
+    "source_weight": 1.1,
+    "season": "2026",
+    "version": "v1",
+    "is_aggregate": false,
+    "notes": "User-trusted comprehensive spreadsheet."
+  }
+]

@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Poetry
+poetry.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Data directory wholesale: OAuth tokens (SQLite), caches, logs, and paid
+# projection files (copyrighted — must never be public)
+data/
+
+# Cache
+*.cache
+__pycache__/
+
+# Logs
+*.log
+
+# Planning tracker: league specifics + manager profiling plans stay local
+.scratch/
+
+# Real Yahoo API captures: contain league member GUIDs/nicknames.
+# Synthetic fixtures elsewhere in tests/fixtures/ ARE committed.
+tests/fixtures/yahoo/
+
+# Internal working docs — noise to a repo viewer (design records, agent
+# instructions, research reports, improvement planning). The public surface
+# is README + code + tests.
+docs/
+CLAUDE.md
+CONTEXT.md
+IMPROVEMENT_PLAN.md
+.claude/
+
+# Dev/debug scripts (spikes, archived debug tooling)
+scripts/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OAuth Tokens (stored in keyring, but just in case)
+tokens.json

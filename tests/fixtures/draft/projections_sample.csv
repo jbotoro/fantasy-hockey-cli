@@ -1,0 +1,4 @@
+player_key,player_name,position,nhl_team,projected_games,G,A,PPP,SOG,HIT,BLK,W,SV,SV%,GAA,SO,ADP,market_rank,tier
+427.p.1,Elite Center,C,EDM,80,45,70,40,300,55,30,,,,,,5,4,1
+427.p.2,Banger Wing,LW,TOR,78,25,35,15,240,180,55,,,,,,70,60,4
+427.p.3,Top Goalie,G,NYR,58,,,,,,,35,1700,.920,2.30,5,28,25,2
