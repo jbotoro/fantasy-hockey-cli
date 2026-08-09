@@ -61,6 +61,7 @@ from fantasy_hockey.cli.commands import (
     compare,
     draft,
     insights,
+    intel,
     lineup,
     matchup,
     pickups,
@@ -86,6 +87,7 @@ app.add_typer(schedule.app, name="schedule")
 app.add_typer(compare.app, name="compare")
 app.add_typer(alerts.app, name="alerts")
 app.add_typer(draft.app, name="draft")
+app.add_typer(intel.app, name="intel")
 
 
 @auth_app.command("login")
